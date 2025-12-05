@@ -1,0 +1,65 @@
+{
+	"folders": [
+		{
+			"path": "task_1-1"
+		},
+		{
+			"path": "task_1-2"
+		},
+		{
+			"path": "task_1-3"
+		},
+		{
+			"path": "task_1-4"
+		},
+		{
+			"path": "task_1-5"
+		},
+		{
+			"path": "task_1-6"
+		},
+		{
+			"path": "lib"
+		},
+		{
+			"path": "task_2-2"
+		},
+		{
+			"path": "task_2-4"
+		},
+		{
+			"path": "task_2-7"
+		},
+		{
+			"path": "task_3-1"
+		},
+		{
+			"path": "task_3-2"
+		},
+		{
+			"path": "task_4-2"
+		},
+		{
+			"path": "task_5"
+		},
+		{
+			"path": "task_6"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ses_led.h": "c",
+			"io.h": "c",
+			"interrupt.h": "c",
+			"delay.h": "c",
+			"sfr_defs.h": "c",
+			"iom1280.h": "c"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"platformio.platformio-ide",
+			"danielpinto8zz6.c-cpp-compile-run"
+		]
+	}
+}
